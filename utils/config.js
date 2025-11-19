@@ -13,6 +13,7 @@ const { downloadRedNote } = require('../routes/rednote');
 const { downloadThreads } = require('../routes/threads');
 const { downloadKuaishou } = require('../routes/kuaishou');
 const { downloadWeibo } = require('../routes/weibo');
+const { downloadCosmos } = require('../routes/cosmos');
 
 const PLATFORM_CONFIG = [
   {
@@ -148,6 +149,14 @@ const PLATFORM_CONFIG = [
     mediaType: 'media',
     handler: downloadWeibo,
     exampleUrl: 'https://weibo.com/tv/show/ABC123'
+  },
+  {
+    name: 'Cosmos',
+    command: 'cosmos',
+    domains: ['cosmos.so'],
+    mediaType: 'images',
+    handler: downloadCosmos,
+    exampleUrl: 'https://www.cosmos.so/username/cluster-name'
   }
 ];
 

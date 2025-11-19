@@ -6,7 +6,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/arsya371/prenivdlapp-cli?style=social)](https://github.com/arsya371/prenivdlapp-cli)
 [![GitHub Forks](https://img.shields.io/github/forks/arsya371/prenivdlapp-cli?style=social)](https://github.com/arsya371/prenivdlapp-cli/fork)
 
-**PRENIVDL - Universal Social Media Downloader CLI.** Download videos, images, audio from TikTok, Instagram, YouTube, Twitter/X, Facebook, Spotify, RedNote, Threads, Kuaishou, Weibo & more. Cross-platform: Windows | Linux | macOS | Termux. Free & open-source.
+**PRENIVDL - Universal Social Media Downloader CLI.** Download videos, images, audio from TikTok, Instagram, YouTube, Twitter/X, Facebook, Spotify, RedNote, Threads, Kuaishou, Weibo, Cosmos & more. Cross-platform: Windows | Linux | macOS | Termux. Free & open-source.
 
 ## Key Features
 
@@ -25,6 +25,7 @@
 - **Threads Downloader** - Download videos from Threads posts
 - **Kuaishou Downloader** - Download videos from Kuaishou posts
 - **Weibo Downloader** - Download videos and images from Weibo posts
+- **Cosmos Downloader** - Download images from Cosmos clusters/collections
 - **Beautiful CLI Interface** - Colorful output with ASCII art banner and custom prompt
 - **Interactive Mode** - User-friendly prompts and selections
 - **Fast Downloads** - Efficient downloading with progress indicators
@@ -149,6 +150,7 @@ Simply paste any of these URLs in interactive mode:
 - **Threads**: `https://www.threads.net/@username/post/ABC123`
 - **Kuaishou**: `https://www.kuaishou.com/short-video/ABC123` or `https://ksurl.cn/ABC123`
 - **Weibo**: `https://weibo.com/tv/show/ABC123`
+- **Cosmos**: `https://www.cosmos.so/username/cluster-name`
 
 All files are saved to the specified directory (default: `resultdownload_preniv`).
 
